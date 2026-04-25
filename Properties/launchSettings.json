@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Modul_9_103022400057": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
